@@ -14,6 +14,14 @@ You hand Otto a task, from a chat message, a pull request, a ticket or a Slack t
 - Reacts to GitHub and Slack as things happen, through an event stream per tracked pull request and Slack Socket Mode, and polls only where GitHub sends no event
 - Sessions keep running when you close the app, and everything resumes after a restart
 
+Selecting an inbox item opens its details in a floating pane: a summary, the pull requests, linked issues and the Slack thread, with keys to start or drop it.
+
+![An inbox item's details](docs/inbox.png)
+
+Each background process (GitHub, Slack, pull requests and the rest) has its own pane with what it does, what it produced and its recent runs.
+
+![The GitHub process](docs/process.png)
+
 ## Requirements
 
 - macOS
