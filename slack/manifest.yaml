@@ -1,0 +1,29 @@
+display_information:
+  name: Otto
+  description: A personal work orchestrator. Reads messages addressed to the person who installs it and keeps them on their machine.
+  background_color: "#c8102e"
+features: {}
+oauth_config:
+  scopes:
+    # User-token scopes only: the app acts as the person who installs it, sees what they see, and posts as them.
+    user:
+      - channels:history # messages in public channels they are in (mentions, replies in their threads)
+      - groups:history # the same for private channels
+      - im:history # their DMs
+      - mpim:history # their group DMs
+      - users:read # names for the senders shown in the inbox
+      - channels:read # channel names shown in the inbox
+      - groups:read # private channel names shown in the inbox
+      - chat:write # the automatic "^ bump" reply in their own review-channel threads
+settings:
+  event_subscriptions:
+    user_events:
+      - message.channels
+      - message.groups
+      - message.im
+      - message.mpim
+  interactivity:
+    is_enabled: false
+  org_deploy_enabled: false
+  socket_mode_enabled: true
+  token_rotation_enabled: false

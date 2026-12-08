@@ -1,0 +1,21 @@
+{
+  "linear_workspace": "your-linear-workspace",
+  "default_repo": "your-org/your-repo",
+  "pr_channel_ids": {"code-review": "C0123456789"},
+  "pr_channels": ["code-review"],
+  "slack_ids": {"github-login": "U0123456789"},
+  "github_ignore_titles": ["^chore\\(deps\\):"],
+  "comment_prefix": "[bot]",
+  "user_name": "Your Name",
+  "deploys": {
+    "repo": "your-org/your-deploy-repo",
+    "releases_channel": "C0123456780",
+    "environments": ["staging", "production"],
+    "upgrade_workflow": "upgrade-{env}.yml"
+  },
+  "slack_user": "",
+  "slack_exclude_channels": [],
+  "slack_model": "haiku",
+  "bumps_off": false,
+  "bump_max_age_days": 7
+}
